@@ -1,17 +1,22 @@
 # Clubs
-
+## http://api.volley34.fr/v1/clubs
+Retourne l'ensemble des évènements Volley34 (hors matchs)
+## http://api.volley34.fr/v1/clubs/{{club}}
+Retourne les infos du club {{club}}
+## http://api.volley34.fr/v1/clubs/{{club}}/creneaux
+Retourne les créneaux du club {{club}}
+## http://api.volley34.fr/v1/clubs/{{club}}/equipes
+Retourne la liste des équipes du club {{club}}
+## http://api.volley34.fr/v1/clubs/{{club}}/equipes/{{equipe}} 
+Retourne les infos de l'équipe {{equipe}} du club {{club}}
 ***
-
 # Gymmases
-
+## http://api.volley34.fr/v1/gymnases
 ***
-
 # Equipes
-
+## http://api.volley34.fr/v1/equipes
 ***
-
 # Calendars
-
 ## http://api.volley34.fr/v1/calendars
 Retourne l'ensemble des évènements Volley34 (hors matchs)
 
@@ -39,16 +44,12 @@ Retourne l'évènement correspondant à {{id}}
 ## http://api.volley34.fr/v1/calendars/{{id}}/ical
 
 Retourne l'ical de l'évènement correspondant à {{id}}
-
 ***
-
-# Classements 
-
-***
-
 # Matchs
-
+## http://api.volley34.fr/v1/matchs
 ***
-
+# Classements 
+## http://api.volley34.fr/v1/classements
+***
 # Résultats
-
+## http://api.volley34.fr/v1/resultats
