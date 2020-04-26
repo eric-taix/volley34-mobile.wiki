@@ -16,3 +16,13 @@ Retourne l'ensemble des évènements Volley34 (hors matchs)
 * **club={{club}}** : Retourne les évènements d'un club (public et privés)
 
 Note: un évènement privés n'est visible pas que si l'équipe ou le club est précisé
+
+## http://api.volley34.fr/v1/calendars/{{id}}
+
+Retourne l'évènement correspondant à {{id}}
+
+## http://api.volley34.fr/v1/calendars/{{id}}/ical
+
+Retourne l'ical de l'évènement correspondant à {{id}}
+
+# 
