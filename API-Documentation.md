@@ -14,6 +14,9 @@ Retourne l'ensemble des évènements Volley34 (hors matchs)
 #### Les filtres spécifiques (pouvant compléter les filtres génériques) :
 * **equipe={{equipe}}** : Retourne les évènements d'une équipe (public et privés) 
 * **club={{club}}** : Retourne les évènements d'un club (public et privés)
+* **min={{date}}** : Retourne les évènements après {{date}}
+* **max={{date}}** : Retourne les évènements avant {{date}}
+
 
 Note: un évènement privés n'est visible pas que si l'équipe ou le club est précisé
 
