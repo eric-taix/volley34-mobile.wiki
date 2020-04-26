@@ -1,3 +1,15 @@
+# Clubs
+
+***
+
+# Gymmases
+
+***
+
+# Equipes
+
+***
+
 # Calendars
 
 ## http://api.volley34.fr/v1/calendars
@@ -14,9 +26,9 @@ Retourne l'ensemble des évènements Volley34 (hors matchs)
 #### Les filtres spécifiques (pouvant compléter les filtres génériques) :
 * **equipe={{equipe}}** : Retourne les évènements d'une équipe (public et privés) 
 * **club={{club}}** : Retourne les évènements d'un club (public et privés)
-* **min={{date}}** : Retourne les évènements après {{date}}
+* **min={{date}}** : Retourne les évènements après {{date}} 
 * **max={{date}}** : Retourne les évènements avant {{date}}
-
+* **matchs=true/false** : Retourne les évènements de type match
 
 Note: un évènement privés n'est visible pas que si l'équipe ou le club est précisé
 
@@ -28,4 +40,15 @@ Retourne l'évènement correspondant à {{id}}
 
 Retourne l'ical de l'évènement correspondant à {{id}}
 
-# 
+***
+
+# Classements 
+
+***
+
+# Matchs
+
+***
+
+# Résultats
+
