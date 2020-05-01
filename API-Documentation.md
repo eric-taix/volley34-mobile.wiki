@@ -9,6 +9,8 @@ Retourne les créneaux du club {{club}}
 Retourne la liste des équipes du club {{club}}
 ## http://api.volley34.fr/v1/clubs/{{club}}/equipes/{{equipe}} 
 Retourne les infos de l'équipe {{equipe}} du club {{club}}
+## http://api.volley34.fr/v1/clubs/{{club}}/stats
+Retourne les statistiques de  toutes les équipes du club {{club}}
 ***
 # Gymmases
 ## http://api.volley34.fr/v1/gymnases
