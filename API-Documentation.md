@@ -11,25 +11,52 @@ Retourne la liste des équipes du club {{club}}
 Retourne les infos de l'équipe {{equipe}} du club {{club}}
 ## http://api.volley34.fr/v1/clubs/{{club}}/stats
 Retourne les statistiques de  toutes les équipes du club {{club}}
+## http://api.volley34.fr/v1/clubs/{{club}}/palmares
+Retourne le palmarès du club {{club}}
 ***
 # Gymmases
 ## http://api.volley34.fr/v1/gymnases
+Retourne a liste des gymnases
+## http://api.volley34.fr/v1/gymnases/{{gymnase}}
+Retourne les infos d'un gymnase
+## http://api.volley34.fr/v1/gymnases/{{gymnase}}/creneaux
+Retourne les créneaux d'un gymnase
+## http://api.volley34.fr/v1/gymnases/villes
+Retourne la liste des villes de tous les gymnases
 ***
 # Equipes
 ## http://api.volley34.fr/v1/equipes
+Retourne la liste des équipes 
+## http://api.volley34.fr/v1/equipes/{{equipe}}
+Retourne les infos d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/club
+Retourne les infos de club d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/creneaux
+Retourne les créneaux d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/matchs
+Retourne les matchs d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/competitions
+Retourne les compétitions auxquelles est inscrite une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/resultats
+Retourne les résultats des matchs d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/resultats/{{match}}
+Retourne les résultats d'un match d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/stats
+Retourne les stats d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/palmares
+Retourne le palmarès d'une équipe
+## http://api.volley34.fr/v1/equipes/{{equipe}}/classements
+Retourne les classements d'une équipe
 ***
 # Calendars
 ## http://api.volley34.fr/v1/calendars
 Retourne l'ensemble des évènements Volley34 (hors matchs)
-
 ### Options
-
 #### Les filtres génériques :
 * **?filter=next** : Retourne les évènements à venir
 * **?filter=past** : Retourne les évènements passés
 * **?filter=month&value={{mois}}** : Retourne les évènements du mois numéro `{{mois}}`
 * **?filter=week&value={{semaine}}** : Retourne les évènements de la semaine `{{semaine}}`
-
 #### Les filtres spécifiques (pouvant compléter les filtres génériques) :
 * **equipe={{equipe}}** : Retourne les évènements d'une équipe (public et privés) 
 * **club={{club}}** : Retourne les évènements d'un club (public et privés)
@@ -40,11 +67,9 @@ Retourne l'ensemble des évènements Volley34 (hors matchs)
 Note: un évènement privés n'est visible pas que si l'équipe ou le club est précisé
 
 ## http://api.volley34.fr/v1/calendars/{{id}}
-
 Retourne l'évènement correspondant à {{id}}
 
 ## http://api.volley34.fr/v1/calendars/{{id}}/ical
-
 Retourne l'ical de l'évènement correspondant à {{id}}
 ***
 # Matchs
