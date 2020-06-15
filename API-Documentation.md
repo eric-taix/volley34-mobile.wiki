@@ -74,9 +74,28 @@ Retourne l'ical de l'évènement correspondant à {{id}}
 ***
 # Matchs
 ## http://api.volley34.fr/v1/matchs
+Retourne la liste des matchs
+## http://api.volley34.fr/v1/matchs/{{match}}
+Retourne les infos d'un match
 ***
 # Classements 
 ## http://api.volley34.fr/v1/classements
+Retourne les classements de la saison
+## http://api.volley34.fr/v1/classements/{{competition}}
+Retourne les classements d'une compétition
+## http://api.volley34.fr/v1/classements/{{competition}}/{{division}}
+Retourne les classements d'une division
+## http://api.volley34.fr/v1/classements/{{competition}}/{{division}}/{{poule}}
+retourne les classements d'une poule
+## http://api.volley34.fr/v1/classements/equipes/{{equipe}}
+retourne les classements d'une équipe
 ***
 # Résultats
 ## http://api.volley34.fr/v1/resultats
+Retourne tous les résultats
+## http://api.volley34.fr/v1/resultats/matchs/{{match}}
+Retourne le résultat d'un match
+## http://api.volley34.fr/v1/resultats/{{competition}}
+Retourne tous les résultats d'une compétition
+## http://api.volley34.fr/v1/resultats/equipes/{{equipe}}
+Retourne tous les résultats d'une équipe
